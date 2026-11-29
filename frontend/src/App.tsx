@@ -23,7 +23,7 @@ function Modal({ title, children, close }: { title: string; children: ReactNode;
   </dialog>;
 }
 
-function Brand() { return <div className="brand"><span className="brand-mark" aria-hidden="true">▥</span><span>Repbook</span></div>; }
+function Brand() { return <div className="brand"><span className="brand-mark" aria-hidden="true">▥</span><span>jimmy</span></div>; }
 
 function Auth({ onReady }: { onReady: () => void }) {
   const [register, setRegister] = useState(false);
@@ -43,7 +43,7 @@ function Auth({ onReady }: { onReady: () => void }) {
     } catch (error) { setError(messageOf(error)); if (created) setNotice('Account created. Sign in to continue.'); }
     finally { setBusy(false); }
   }
-  return <div className="auth-layout"><section className="auth-story"><Brand /><div><h1>Repbook</h1></div></section>
+  return <div className="auth-layout"><section className="auth-story"><Brand /><div><h1>jimmy</h1></div></section>
     <main className="auth-main"><div className="auth-card"><h2>{register ? 'Start your training log' : 'Welcome back'}</h2>
       {error && <div className="notice error" role="alert">{error}</div>}{notice && <p role="status">{notice}</p>}
       <form onSubmit={submit}><fieldset disabled={busy}><label>Username<input name="username" autoComplete="username" required maxLength={100} autoFocus /></label><label>Password<input name="password" type="password" autoComplete={register ? 'new-password' : 'current-password'} required maxLength={72} /></label><button className="primary full">{busy ? 'Please wait…' : register ? 'Create account' : 'Sign in'} <span aria-hidden="true">↗</span></button></fieldset></form>
