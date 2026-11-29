@@ -5,3 +5,6 @@
 *.log
 tmp/
 .vscode/
+/router_integration_test.go
+/frontend_serving_test.go
+/frontend/tests/
